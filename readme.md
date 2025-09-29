@@ -2,7 +2,6 @@
 
 - Chief wrangler of runaway data herds.
 - Architect of pipelines that survive schema earthquakes and caffeine-fueled deploys.
-- Former Director of Accidental Microservice Creation at an undisclosed Fortune-something.
 - Currently moonlighting as the last line of defense between marketing data and utter entropy.
 
 ## Currently Learning
@@ -32,3 +31,4 @@
 - Once refactored a monolith so cleanly it now qualifies as a minimalist art piece.
 - Thinks "legacy code" is just code that hasn't met me yet.
 - Believes SELECT * is a cry for help.
+
